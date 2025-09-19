@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Cafe Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <img src="images/logo6.webp" alt="Logo">
+            Coffee House
+        </a>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    <div class="theme-switcher">
+        <button class="light-btn" id="lightBtn">Light Theme</button>
+        <button class="dark-btn" id="darkBtn">Dark Theme</button>
+    </div>
+    </nav>
+</header>
+    
+
+
+   
+<section class="hero">
+  <div class="hero-left">
+    <h1>Discover Our Menu</h1>
+    <a href="#menu" class="hero-btn">View Menu</a>
+  </div>
+  <div class="hero-right">
+    <h1>Book a Table</h1>
+    <a href="#contact" class="hero-btn">Reserve Now</a>
+  </div>
+</section>
+
+
+    <section class="menu" id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+
+
+            <article class="dish"><img src="images/salad.jpg" alt="Salad">
+                <div class="meta">
+                    <h4>Greek Salad</h4>
+                    <p>Feta, olives, cucumber, lemon vinaigrette</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/salman.jpg" alt="Grilled Salmon">
+                <div class="meta">
+                    <h4>Grilled Salmon</h4>
+                    <p>With lemon butter and seasonal veg</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/pasta2.webp" alt="Pasta Primavera">
+                <div class="meta">
+                    <h4>Pasta Primavera</h4>
+                    <p>Light pasta with garden vegetables</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/fries.jpg" alt="Steak Frites">
+                <div class="meta">
+                    <h4>Steak Frites</h4>
+                    <p>Seared steak with fries and herb butter</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/veganbowl.webp" alt="Vegan Bowl">
+                <div class="meta">
+                    <h4>Vegan Bowl</h4>
+                    <p>Roasted veg, quinoa, tahini drizzle</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/burger2.jpg" alt="Burger">
+                <div class="meta">
+                    <h4>Classic Burger</h4>
+                    <p>Beef patty, pickles, special sauce</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/tart.jpg" alt="Dessert">
+                <div class="meta">
+                    <h4>Chocolate Tart</h4>
+                    <p>Rich chocolate ganache with sea salt</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/toast.jpg" alt="Brunch Toast">
+                <div class="meta">
+                    <h4>Avocado Toast</h4>
+                    <p>Sourdough, smashed avo, chili flakes</p>
+                </div>
+            </article>
+            <article class="dish"><img src="images/soup.webp" alt="Soup">
+                <div class="meta">
+                    <h4>Tomato Soup</h4>
+                    <p>Slow-simmered with basil and cream</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <section class="specials" id="specials">
+        <h2>Dish of the Day</h2>
+        <div class="card">
+            <h3>Grilled Salmon with Lemon Butter</h3>
+
+
+            <div class="card-content" id="card-content">
+                <img src="images/salman.jpg" alt="Grilled Salmon">
+                <p>
+                    Freshly grilled salmon served with a tangy lemon butter sauce, seasonal vegetables, and herb
+                    rice.
+                </p>
+            </div>
+
+            <button id="toggle-btn">Show Special</button>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="faq-section" id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <input type="radio" name="accordion" id="q1">
+            <label for="q1">What are your delivery hours? <span class="icon"></span></label>
+            <div class="faq-content">
+                <p>We deliver from 11:00 AM to 11:00 PM, seven days a week.</p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <input type="radio" name="accordion" id="q2">
+            <label for="q2">Do you have vegan options? <span class="icon"></span></label>
+            <div class="faq-content">
+                <p>Yes, we have a variety of vegan dishes including salads, pastas, and daily specials.</p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <input type="radio" name="accordion" id="q3">
+            <label for="q3">Can I reserve a table online? <span class="icon"></span></label>
+            <div class="faq-content">
+                <p>Absolutely! You can reserve your table directly on our website through the reservation form.</p>
+            </div>
+        </div>
+
+        <div class="faq">
+            <input type="radio" name="accordion" id="q4">
+            <label for="q4">Do you offer catering services? <span class="icon"></span></label>
+            <div class="faq-content">
+                <p>Yes, we provide catering for private events, birthdays, and corporate gatherings.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cotact" id="contact">
+        <div class="form-box contact">
+            <h2>Reserve a Table</h2>
+
+            <form id="reservation-form" novalidate>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                <div id="error-message" class="error-message">Please enter a valid email (must contain “@”).</div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 My Coffee House. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        </div>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+
+</html>
